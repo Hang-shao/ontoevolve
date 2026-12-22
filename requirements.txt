@@ -4,7 +4,7 @@ numpy==1.26.4
 scipy==1.13.1
 scikit-learn==1.5.1
 matplotlib==3.9.2
-requests==2.32.3
+requests==2.33.0
 rdflib==7.6.0
 owlready2==0.51
 psutil==5.9.0
